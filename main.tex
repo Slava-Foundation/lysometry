@@ -1,4 +1,4 @@
-% Editable reconstruction of the Russian v5 source edition.
+% Working edition based on the Russian v5 source edition.
 \documentclass[a4paper,11pt]{article}
 \usepackage[margin=20mm,top=60bp,bottom=43bp,headheight=15bp,headsep=24bp,footskip=20bp]{geometry}
 \usepackage{fontspec}
@@ -26,6 +26,9 @@
 \fancyfoot[C]{\small\thepage}
 \renewcommand{\headrulewidth}{0.4pt}
 
+% Redaction bar, in the manner of a blacked-out document.
+\newcommand{\redacted}[1][4.5em]{\rule[-0.28ex]{#1}{1.15em}}
+
 \newcommand{\chaptertag}[1]{%
   \par\noindent{\small\sffamily\color{mutedgreen}#1}\par\nobreak
 }
@@ -43,7 +46,7 @@
 \hypersetup{
   pdftitle={Лысометрия и логика чебуреков},
   pdfsubject={Lysometry and the Logic of Chebureks; working edition based on the Russian v5 source},
-  pdfkeywords={lysometry, tropical lysometry, equatorial lysometry, cheburek logic}
+  pdfkeywords={lysometry, tropical lysometry, equatorial lysometry, trichometry, cheburek logic}
 }
 
 \begin{document}

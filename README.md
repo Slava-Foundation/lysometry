@@ -2,11 +2,11 @@
 
 **Editorial repository for _Lysometry and the Logic of Chebureks_**
 
-The monograph presents the definitions and computational methods of lysometry. It develops tropical and equatorial coordinate functions and examines how integral measurements constrain the reconstruction of prior states. The recovery of Zemlyanka serves as the motivating problem within the model.
+The monograph presents the definitions and computational methods of lysometry. It develops tropical and equatorial coordinate functions and examines how integral measurements constrain the reconstruction of prior states. The recovery of Zimlyanka serves as the motivating problem within the model.
 
 ## Editions
 
-The original-language manuscript is Russian. Editorial documentation and public correspondence are in English. The [LaTeX transcription](main.tex) preserves the v5 edition’s notation and deliberate illegibilities. Text, equations, and three diagrams are editable; the original cover and Martian formula are included as images. The transcription is not the original typesetting source.
+The original-language manuscript is Russian. Editorial documentation and public correspondence are in English. The [LaTeX working edition](main.tex) is based on v5, preserves its deliberate illegibilities, and identifies extensions to the model. Text, equations, and three diagrams are editable; the original cover and Martian formula are included as images. The LaTeX files are not the original typesetting source.
 
 The [v5 release](https://github.com/Slava-Foundation/lysometry/releases/tag/textbook-v5) contains both the reconstructed PDF and the unmodified source PDF. Use the unmodified PDF when exact visual reproduction is required.
 
