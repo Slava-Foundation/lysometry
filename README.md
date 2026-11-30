@@ -8,7 +8,22 @@ The work is **mathematical satire**. Its fictional institutions, dates, and narr
 
 ## Editions
 
-The original-language manuscript is Russian. Editorial documentation and public correspondence are in English. The LaTeX transcription preserves the source edition’s notation and deliberate illegibilities; translation and substantive revision are separate editorial tasks.
+The original-language manuscript is Russian. Editorial documentation and public correspondence are in English. The [LaTeX transcription](main.tex) preserves the v5 edition’s notation and deliberate illegibilities. Text, equations, and three diagrams are editable; the original cover and Martian formula are included as images. The transcription is not the original typesetting source.
+
+The [v5 release](https://github.com/Slava-Foundation/lysometry/releases/tag/textbook-v5) contains both the reconstructed PDF and the unmodified source PDF. Use the unmodified PDF when exact visual reproduction is required.
+
+**Credit, as printed on the source cover:** Кутушкин С. Д., Платонов М. Р., Семёнов М. В., Химиченко Я., and Черн Д. П. The Foundation maintains the transcription; it does not replace the original credits. No general reuse license is asserted for the manuscript or its illustrations.
+
+### Build the textbook
+
+From the repository root, using [Tectonic](https://tectonic-typesetting.github.io/) 0.17.0:
+
+```sh
+mkdir -p build
+tectonic --untrusted --outdir build main.tex
+```
+
+The result is `build/main.pdf`. The first build may download the TeX bundle. The bundled [Noto fonts](fonts/) retain their [SIL Open Font License](fonts/OFL.txt); this license does not apply to the manuscript or figures.
 
 ## Contributions
 

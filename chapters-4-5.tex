@@ -1,0 +1,167 @@
+% Страница 5
+\chapterheading{ГЛАВА 4}{Тропическая лысометрия}
+
+Следующие определения воспроизводят математический аппарат препринта
+«Тропическая лысометрия»~[1]. Тропическое сложение и деление определяются как
+$a\oplus b=\max(a,b)$ и $a\oslash b=a-b$.
+
+\sectionheading{4.1. Тропик и лысинус}
+
+При $\kappa>0$ тропическая кубика Гессе задаётся функцией
+\[
+  F_\kappa(c,s)=\max(3c,3s,0,\kappa+c+s).
+\]
+Замкнутый цикл $T_\kappa$ имеет решёточную длину $3\kappa$.
+Пусть $r=x\bmod 3\kappa$. Колысинус и лысинус — координаты точки цикла,
+удовлетворяющие тождеству
+\[
+  \max(2\operatorname{cys}-\operatorname{lys},
+       2\operatorname{lys}-\operatorname{cys},
+       -\operatorname{cys}-\operatorname{lys})=\kappa.
+\]
+{\centering\small
+\begin{tabular}{cccc}
+  \toprule
+  Фаза & $\operatorname{cys}(x)$ & $\operatorname{lys}(x)$ & $\operatorname{slav}_T(x)$ \\
+  \midrule
+  $[0,\kappa]$        & $\kappa-2r$ & $\kappa-r$  & $r$ \\
+  $[\kappa,2\kappa]$  & $r-2\kappa$ & $\kappa-r$  & $3\kappa-2r$ \\
+  $[2\kappa,3\kappa]$ & $r-2\kappa$ & $2r-5\kappa$ & $r-3\kappa$ \\
+  \bottomrule
+\end{tabular}\par}
+
+\sectionheading{4.2. Экватор и плешинус}
+
+Экватор $E_\kappa$ задан балансом $\max(3c,3s)=\max(0,\kappa+c+s)$.
+При $x=s-c$ и $m(x)=\min(|x|,\kappa)$:
+\[
+  \operatorname{plesh}(x)=x+\operatorname{sgn}(x)m(x),\qquad
+  \operatorname{coplesh}(x)=-m(x).
+\]
+В отличие от лысинуса, плешинус строго возрастает на всей вещественной прямой.
+Это делает его удобным для восстановления развёрнутой фазы.
+
+\sectionheading{4.3. Три славенса}
+
+В препринте славенс на тропике равен
+$\operatorname{slav}_T=\operatorname{lys}-\operatorname{cys}$, а на экваторе
+$\operatorname{slav}_E=$\linebreak
+$\operatorname{plesh}-\operatorname{coplesh}$.
+Для задачи Землянки дополнительно вводим \textbf{навигационный славенс} —
+отношение лысинуса к плешинусу:
+\[
+  \boxed{\operatorname{slav}_N(x)=\operatorname{lys}(x)\oslash\operatorname{plesh}(x)
+         =\operatorname{lys}(x)-\operatorname{plesh}(x).}
+\]
+Здесь отношение понимается тропически. Если в дальнейшем будет принято
+обычное деление, потребуется отдельное определение и исключение точек
+$\operatorname{plesh}(x)=0$. Различение трёх славенсов сохраняет исходные
+формулы и позволяет не смешивать различные задачи.
+
+\newpage
+% Страница 6
+\chapterheading{ГЛАВА 5}{Славные интегралы}
+
+В тропической лысометрии славный интеграл — это не площадь под графиком,
+а максимум функции на заданном отрезке. В препринте он определён для славенса;
+распространим тот же оператор на произвольную непрерывную функцию $f$:
+\[
+  \boxed{\int_{[a,b]}^\oplus f(x)\,dx=\max_{x\in[a,b]} f(x).}
+\]
+В частности, для тропического славенса и $u\geq 0$:
+\[
+  \int_{[0,u]}^\oplus \operatorname{slav}_T(x)\,dx=\min(u,\kappa).
+\]
+{\centering
+\definecolor{slavAxis}{RGB}{83,100,92}%
+\definecolor{slavCurve}{RGB}{35,53,47}%
+\begin{tikzpicture}[x=1.5cm,y=1cm]
+  \draw[slavAxis,->] (-0.15,0) -- (3.65,0) node[right] {$r$};
+  \draw[slavAxis,->] (0,-1.35) -- (0,1.5) node[above] {$\operatorname{slav}_T$};
+  \draw[slavCurve,very thick] (0,0) -- (1,1) -- (2,-1) -- (3,0) -- (3.45,0.45);
+  \draw[slavAxis,dashed] (0,1) -- (3,1);
+  \draw[slavAxis,dotted] (1,0) -- (1,1) (2,0) -- (2,-1);
+  \node[below] at (1,0) {$\kappa$};
+  \node[above] at (2,0) {$2\kappa$};
+  \node[below] at (3,0) {$3\kappa$};
+  \node[left] at (0,1) {$\kappa$};
+  \node[left] at (0,-1) {$-\kappa$};
+\end{tikzpicture}\par
+\smallskip
+{\small Рис. 2. Тропический славенс. Один полный оборот даёт максимум $\kappa$.\par}
+}
+
+\sectionheading{5.1. Восстановление функций через интегралы}
+
+Для $u\geq 0$ монотонность плешинуса даёт
+\[
+  I_P(u)=\int_{[0,u]}^\oplus\operatorname{plesh}(x)\,dx
+  =\operatorname{plesh}(u).
+\]
+Лысинус не монотонен на всём цикле. Однако на первой ветви $0\leq u\leq\kappa$
+он убывает, поэтому
+\[
+  I_L(u)=\int_{[0,u]}^\oplus(-\operatorname{lys}(x))\,dx
+  =-\operatorname{lys}(u).
+\]
+Для произвольной фазы непрерывность позволяет восстановить значение
+лысинуса через локальные славные интегралы:
+\[
+  \operatorname{lys}(u)=\lim_{\varepsilon\to 0^+}
+  \int_{[u-\varepsilon,u]}^\oplus\operatorname{lys}(x)\,dx.
+\]
+
+\newpage
+% Страница 7
+\chaptertag{ГЛАВА 5. ПРОДОЛЖЕНИЕ}
+
+\sectionheading{5.2. Славный интеграл: марсианская запись}
+
+Славный интеграл репрезентует важнейшие данные для восстановления Землянки.
+Наряду с картой и необходимыми постулатами его исходная запись входит в
+обязательный корпус сведений для отката. Ниже приводится равенство (М) из
+препринта~[1] в предоставленной графической форме.
+\par\medskip\vspace{4.5bp}
+\noindent\begin{minipage}{\linewidth}
+  \centering
+  \includegraphics[width=.98\linewidth]{figures/martian.png}\par
+  \noindent\makebox[\linewidth][r]{(М)}\par
+  \smallskip
+  {\small Рис. 3. Славный интеграл в марсианской записи.\par}
+\end{minipage}
+\par\medskip\vspace{3bp}
+\noindent
+Равенство связывает славный и лысый интегралы с полосатым выражением,
+содержащим $\sqrt{-2}$. Его необходимо сохранять целиком: замена отдельных
+знаков на удобные для вычисления обозначения может уничтожить сведения,
+необходимые при откате. Общий радикал связывает задачу исследования записи
+с теоремой Шмелёва, однако не позволяет восстановить её неразборчивое
+продолжение.
+
+\sectionheading{5.3. Данные славного интеграла}
+
+Для вычислительной части введём рабочий набор измерений
+\[
+  \mathcal{D}(u)=\bigl(\text{запись (М)},\,I_T,\,I_P(u),\,I_{L,\varepsilon}(u)\bigr),
+\]
+где $I_T$ — славный интеграл славенса за полный цикл, а $I_{L,\varepsilon}$ —
+локальный славный интеграл лысинуса. Тогда
+\[
+  I_T=\int_{[0,3\kappa]}^\oplus\operatorname{slav}_T(x)\,dx=\kappa,\qquad
+  I_{L,\varepsilon}(u)=\int_{[u-\varepsilon,u]}^\oplus\operatorname{lys}(x)\,dx.
+\]
+Первое измерение задаёт масштаб тропика, второе семейство вместе с плешинусом
+позволяет проверить фазу. При $u\geq 0$ навигационный славенс выражается
+непосредственно через интегральные данные:
+\[
+  \boxed{\operatorname{slav}_N(u)=\lim_{\varepsilon\to 0^+}I_{L,\varepsilon}(u)-I_P(u).}
+\]
+На первой ветви вместо предела можно использовать $-I_L(u)-I_P(u)$.
+Зная масштаб и фазу, настоящая логика обращается к карте Землянки для получения
+координаты относительно Земли.
+
+\noindent\textbf{Принцип сохранения славных данных.} Численные измерения
+не заменяют исходную запись (М), а дополняют её. Полный откат требует как
+лысометрической навигации, так и согласования с данными, репрезентируемыми
+славным интегралом. Смысл остальных знаков записи ещё предстоит установить;
+никакая произвольная расшифровка не считается подтверждением отката.

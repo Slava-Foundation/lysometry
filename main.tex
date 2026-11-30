@@ -1,0 +1,63 @@
+% Editable reconstruction of the Russian v5 source edition.
+\documentclass[a4paper,11pt]{article}
+\usepackage[margin=20mm,top=60bp,bottom=43bp,headheight=15bp,headsep=24bp,footskip=20bp]{geometry}
+\usepackage{fontspec}
+\usepackage[russian]{babel}
+\usepackage{amsmath,amssymb,booktabs}
+\usepackage{fancyhdr,graphicx,tikz,xcolor}
+\usepackage[unicode,hidelinks]{hyperref}
+
+\setmainfont{NotoSerif}[
+  Path=fonts/,Extension=.ttf,UprightFont=*-Regular,
+  BoldFont=*-ExtraBold,ItalicFont=*-Italic,BoldItalicFont=*-ExtraBoldItalic
+]
+\setsansfont{NotoSans}[Path=fonts/,Extension=.ttf,UprightFont=*-Regular]
+\definecolor{covergreen}{HTML}{23352F}
+\definecolor{mutedgreen}{HTML}{53645C}
+\setlength{\parindent}{13.091bp}
+\setlength{\parskip}{3pt}
+\setlength{\topskip}{11.64bp}
+\raggedbottom
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{mutedgreen}ПГУ / ПЛЕШТУ «ЛЫСИУС»}
+\fancyhead[R]{\small\sffamily\color{mutedgreen}ЛОГИКА ЧЕБУРЕКОВ}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\newcommand{\chaptertag}[1]{%
+  \par\noindent{\small\sffamily\color{mutedgreen}#1}\par\nobreak
+}
+\newcommand{\chapterheading}[2]{%
+  \chaptertag{#1}%
+  \nobreak\vspace{-5.07bp}%
+  \noindent\hspace*{\parindent}{\LARGE\bfseries\color{covergreen}#2\par}%
+  \nobreak\vspace{21.56bp}\nointerlineskip\hrule height .4pt
+  \nobreak\vspace{9.73bp}%
+}
+\newcommand{\sectionheading}[1]{%
+  \par\addvspace{23pt}\noindent{\Large\bfseries #1\par}\nobreak\vspace{12pt}%
+}
+
+\hypersetup{
+  pdftitle={Лысометрия и логика чебуреков},
+  pdfsubject={Mathematical satire; editable reconstruction of the Russian v5 edition},
+  pdfkeywords={lysometry, mathematical satire, cheburek logic}
+}
+
+\begin{document}
+\thispagestyle{empty}
+\special{papersize=1024bp,1536bp}%
+\AddToHookNext{shipout/background}{%
+  \put(0,0){\hspace*{-.25bp}\raisebox{-1536.375bp}[0pt][0pt]{%
+    \includegraphics[width=1024.5bp,height=1536.75bp]{figures/cover.png}}}%
+}
+\null\newpage
+\special{papersize=210mm,297mm}%
+\input{chapters-1-3}
+\newpage
+\input{chapters-4-5}
+\newpage
+\input{chapters-6-7}
+\end{document}
