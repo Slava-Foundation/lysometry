@@ -2,9 +2,7 @@
 
 **Editorial repository for _Lysometry and the Logic of Chebureks_**
 
-The monograph introduces lysometry, the quantitative apparatus of a fictional discipline concerned with the recovery of Zemlyanka from a black hole. Its remit includes tropical and equatorial coordinate functions, the preservation of glorious integrals, and the conditions under which a rollback may be declared complete.
-
-The work is **mathematical satire**. Its fictional institutions, dates, and narrative should not be read as real affiliations, historical claims, or physical results. No journal peer review is claimed.
+The monograph presents the definitions and computational methods of lysometry. It develops tropical and equatorial coordinate functions and examines how integral measurements constrain the reconstruction of prior states. The recovery of Zemlyanka serves as the motivating problem within the model.
 
 ## Editions
 
