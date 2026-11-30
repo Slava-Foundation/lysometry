@@ -12,6 +12,8 @@ The original-language manuscript is Russian. Editorial documentation and public 
 
 The [v5 release](https://github.com/Slava-Foundation/lysometry/releases/tag/textbook-v5) contains both the reconstructed PDF and the unmodified source PDF. Use the unmodified PDF when exact visual reproduction is required.
 
+The [working edition](https://slava-foundation.github.io/lysometry/) serves the [latest compiled PDF](https://slava-foundation.github.io/lysometry/lysometry.pdf). GitHub Actions checks pull requests and publishes successful builds from `main`.
+
 **Credit, as printed on the source cover:** Кутушкин С. Д., Платонов М. Р., Семёнов М. В., Химиченко Я., and Черн Д. П. The Foundation maintains the transcription; it does not replace the original credits. No general reuse license is asserted for the manuscript or its illustrations.
 
 ### Build the textbook
